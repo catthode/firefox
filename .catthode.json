@@ -1,5 +1,12 @@
 {
   "name": "Firefox",
-  "icon": "fa-brands fa-firefox-browser",
-  "description": "Signed-ready static Catthode theme for Mozilla Firefox."
+  "description": "Static browser theme covering tabs, toolbars, popups, sidebars, and new tabs.",
+  "keywords": "firefox mozilla browser webextension addons amo theme",
+  "icon": {
+    "glyph": "F"
+  },
+  "install": {
+    "text": "Download the release ZIP",
+    "copy": "git clone https://github.com/catthode/firefox"
+  }
 }
